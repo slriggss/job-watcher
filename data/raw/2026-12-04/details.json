@@ -1,0 +1,13 @@
+{
+ "fetched": 3,
+ "failed": 3,
+ "blocked": [
+  "blueowl",
+  "capitalgroup"
+ ],
+ "posting_ids": [
+  "capitalgroup:JR6077",
+  "capitalgroup:JR6359",
+  "vanguard:183039"
+ ]
+}
