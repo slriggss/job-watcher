@@ -12,6 +12,14 @@ from jobwatcher.titlerule import in_role
     "Manager, Corporate Governance",
     "Net-Zero Strategy Lead",
     "Responsible Investing Specialist",
+    "ESG Data Engineer",                       # technical, but ESG
+    "Compliance Officer",
+    "Senior Regulatory Compliance Manager",
+    "Vice President, Strategy",
+    "Corporate Development Associate",
+    "Investor Relations Associate",
+    "Client Reporting Analyst",
+    "RFP Specialist",
 ])
 def test_in_role(title):
     assert in_role(title)
@@ -23,6 +31,11 @@ def test_in_role(title):
     "Data Governance Analyst",
     "Environmental Health and Safety Coordinator",
     "Registered Wealth Service Associate",
+    "Compliance Engineer, Platform",
+    "Cybersecurity Strategy Lead",
+    "Technology Strategy Architect",
+    "Strategic Sourcing Manager",
+    "Credit Risk Analyst",
     "",
     None,
 ])
@@ -76,13 +89,13 @@ def test_am_esg_only_applies_to_asset_managers():
 
 # ---- compliance and risk analysts ---------------------------------------------------------------------------
 def test_compliance_and_risk_analysts_are_in_role():
-    for title in ("Senior Compliance Analyst", "Risk Analyst II", "Analyst, Investment Compliance",
+    for title in ("Senior Compliance Analyst", "Analyst, Investment Compliance",
                   "Operational Risk Analyst", "Analyst, Global Compliance Regulatory Change"):
         assert in_role(title), title
 
 
-def test_other_compliance_and_risk_titles_are_not_widened_into_the_role():
-    for title in ("Compliance Manager", "Chief Risk Officer", "Senior Risk Manager", "Equity Analyst"):
+def test_generic_risk_and_finance_titles_are_not_in_the_role():
+    for title in ("Chief Risk Officer", "Senior Risk Manager", "Risk Analyst II", "Equity Analyst"):
         assert not in_role(title), title
 
 

@@ -1,7 +1,7 @@
 """The title rules.
 
-in_role      - ESG / sustainability analyst work, compliance and risk analyst work, and engagement and policy
-               work, at any employer.
+in_role      - work on the 2027 resume at any employer: ESG / sustainability / stewardship, compliance, strategy and
+               investor relations (plus engagement and policy work). Straight technical roles are out unless ESG.
 am_esg       - the same work at an investment management firm, using a broader rule: titles that imply
                stewardship or governance work without naming ESG (a bare "Governance Analyst", "Proxy Analyst",
                "Issuer Engagement"). Everything in_role at an asset manager is also am_esg.
@@ -30,9 +30,6 @@ AM_EXCLUDE = re.compile(
 )
 
 
-# Compliance and risk analyst roles are also in role: the title needs `compliance` or `risk` together with `analyst`.
-RISK_OR_COMPLIANCE = re.compile(r"\b(compliance|risk)\b")
-ANALYST = re.compile(r"\banalyst\w*\b")
 
 
 def esg_role(title: str) -> bool:
@@ -54,12 +51,48 @@ ADJACENT_EXCLUDE = re.compile(
     r"policyholder|accounting|counsel|lawyer|attorney|intern|legal)\b")
 
 
+# Compliance, strategy and investor-relations work (the rest of the 2027 resume). Each is a title term on its own.
+COMPLIANCE = re.compile(
+    r"\b(compliance|regulatory|regulation|aml|anti[- ]money laundering|kyc|conduct risk|"
+    r"(?:regulatory|operational|enterprise|governance|esg|climate|sustainability) risk|"
+    r"chief compliance|cco|surveillance|trade compliance|code of ethics)\b")
+STRATEGY = re.compile(
+    r"\b(strateg(?:y|ic)|corporate development|chief of staff)\b")
+STRATEGY_EXCLUDE = re.compile(
+    r"\b(strategic (?:sourcing|account|accounts|procurement|vendor|partnerships? sales|sales)|sourcing strateg\w*|"
+    r"go[- ]to[- ]market|marketing strateg\w*|brand strateg\w*|sales strateg\w*|trading strateg\w*|"
+    r"(?:equity|fixed income|credit|quantitative|systematic) strateg(?:y|ist)s?)\b")
+INVESTOR_RELATIONS = re.compile(
+    r"\b(investor relations|investor communications?|investor reporting|shareholder (?:relations|communications?)|"
+    r"client reporting|client relations|institutional reporting|rfp|ddq|rfp/ddq)\b")
+
+# Straight technical roles are out, unless the title is ESG or sustainability work ("ESG Data Engineer" stays).
+TECHNICAL = re.compile(
+    r"\b(software|developer|development engineer|devops|sre|engineer\w*|programmer|architect\w*|cyber\w*|infosec|"
+    r"information security|data scientist|machine learning|ml|database|dba|sysadmin|network|cloud|full[- ]stack|"
+    r"backend|back[- ]end|front[- ]end|frontend|it|technology|technical|qa|sdet|ios|android|java|python|sql|"
+    r"salesforce|sap|api|platform|infrastructure|devsecops|data engineering|analytics engineer\w*)\b")
+# Other work that happens to share a word with the resume's fields.
+NOT_RESUME = re.compile(
+    r"\b(counsel|attorney|lawyer|paralegal|events?|accounting|(?:credit|cyber|cybersecurity|security|lending|underwriting|"
+    r"pricing|fraud|insurance|model) policy|policy (?:enforcement|administration|admin|servicing|operations|issuance|"
+    r"underwriting)|policyholder)\b")
+
+
 def in_role(title: str) -> bool:
+    """On the 2027 resume: ESG/sustainability, compliance, strategy or investor relations, and not a technical job.
+
+    ESG and sustainability titles always count, even technical ones. Every other family loses to TECHNICAL."""
     t = (title or "").lower()
     if EXCLUDE.search(t):
         return False
-    return (bool(INCLUDE.search(t)) or bool(RISK_OR_COMPLIANCE.search(t) and ANALYST.search(t))
-            or bool(ADJACENT_INCLUDE.search(t) and not ADJACENT_EXCLUDE.search(t)))
+    if esg_role(title):
+        return True
+    if TECHNICAL.search(t) or NOT_RESUME.search(t):
+        return False
+    return bool(COMPLIANCE.search(t) or INVESTOR_RELATIONS.search(t)
+                or (STRATEGY.search(t) and not STRATEGY_EXCLUDE.search(t))
+                or (ADJACENT_INCLUDE.search(t) and not ADJACENT_EXCLUDE.search(t)))
 
 
 # Risk and compliance teams: their titles say nothing about ESG, so only the posting text can qualify them.
