@@ -183,3 +183,25 @@ def test_greenhouse_posted_date_is_the_utc_date():
                     {"id": 3, "title": "t", "absolute_url": "u"}]}
     dates = [r["posted_date"] for r in normalize_greenhouse(SRC_A, raw)]
     assert dates == ["2026-10-11", "2026-10-10", ""]
+
+
+def test_after_several_refusals_later_sources_do_not_wait(monkeypatch):
+    import requests
+    from jobwatcher import pipeline
+
+    def refuse(src):
+        response = requests.Response()
+        response.status_code = 429
+        raise requests.HTTPError(response=response)
+
+    slept = []
+    monkeypatch.setitem(pipeline.FETCH, "fake", refuse)
+    monkeypatch.setattr(pipeline.time, "sleep", slept.append)
+    pipeline._gave_up.clear()
+    for n in range(5):
+        try:
+            pipeline._fetch_patiently({"name": f"s{n}", "ats": "fake"})
+        except requests.HTTPError:
+            pass
+    assert len(slept) == pipeline.MAX_GIVE_UPS * len(pipeline.RATE_LIMIT_WAITS)
+    pipeline._gave_up.clear()

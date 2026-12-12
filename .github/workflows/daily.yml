@@ -18,7 +18,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     outputs:
       run_date: ${{ steps.fetch.outputs.run_date }}
       ran: ${{ steps.fetch.outputs.ran }}

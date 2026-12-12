@@ -26,16 +26,24 @@ OVERFLOW_MARK = "<!-- job-watcher:overflow -->"  # first line of every overflow 
 
 
 RATE_LIMIT_WAITS = (45, 120, 240)  # seconds to wait after a 429 before pulling the same source again
+# After this many sources have used up every wait, the host is clearly refusing this run: later sources are tried
+# once, without waiting, so the run finishes and saves what it did get. 19 sources x 7 minutes overran the job.
+MAX_GIVE_UPS = 3
+_gave_up = []
 
 
 def _fetch_patiently(src):
     """Fetch one source; if the host answers 429 (rate limit), wait and try again instead of giving up.
     Workday throttles GitHub's shared runner addresses, and a source that only got a few seconds of backoff failed."""
-    for wait in (*RATE_LIMIT_WAITS, None):
+    waits = RATE_LIMIT_WAITS if len(_gave_up) < MAX_GIVE_UPS else ()
+    for wait in (*waits, None):
         try:
             return FETCH[src["ats"]](src)
         except requests.HTTPError as e:
-            if e.response is None or e.response.status_code != 429 or wait is None:
+            if e.response is None or e.response.status_code != 429:
+                raise
+            if wait is None:
+                _gave_up.append(src["name"])
                 raise
             print(f"429 {src['name']}: Retry-After={e.response.headers.get('Retry-After')!r}, waiting {wait}s", flush=True)
             time.sleep(wait)
@@ -76,6 +84,7 @@ def fetch_all(date, sources=None):
     if (day_dir / "results.json").exists():
         old_results = {r["name"]: r for r in json.loads((day_dir / "results.json").read_text(encoding="utf-8"))}
     todo = SOURCES if sources is None else sources
+    _gave_up.clear()
     workday = [x for x in todo if x["ats"] == "workday"]
     others = [x for x in todo if x["ats"] != "workday"]
     with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=2) as slow:
