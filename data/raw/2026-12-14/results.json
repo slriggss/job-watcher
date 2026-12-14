@@ -1,0 +1,289 @@
+[
+ {
+  "name": "statestreet",
+  "employer": "State Street",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+ },
+ {
+  "name": "invesco",
+  "employer": "Invesco",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs"
+ },
+ {
+  "name": "mastercard",
+  "employer": "Mastercard",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+ },
+ {
+  "name": "morganstanley",
+  "employer": "Morgan Stanley",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
+ },
+ {
+  "name": "northerntrust",
+  "employer": "Northern Trust",
+  "ok": true,
+  "count": 609,
+  "error": ""
+ },
+ {
+  "name": "nuveen",
+  "employer": "Nuveen (TIAA)",
+  "ok": true,
+  "count": 179,
+  "error": ""
+ },
+ {
+  "name": "blueowl",
+  "employer": "Blue Owl",
+  "ok": true,
+  "count": 59,
+  "error": ""
+ },
+ {
+  "name": "wellington",
+  "employer": "Wellington Management",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs"
+ },
+ {
+  "name": "jpmorgan",
+  "employer": "JPMorgan Chase",
+  "ok": true,
+  "count": 278,
+  "error": ""
+ },
+ {
+  "name": "russell",
+  "employer": "Russell Investments (Seattle)",
+  "ok": true,
+  "count": 34,
+  "error": ""
+ },
+ {
+  "name": "ameriprise",
+  "employer": "Ameriprise (Columbia Threadneedle)",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/ameriprise/jobs"
+ },
+ {
+  "name": "blackrock",
+  "employer": "BlackRock",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs"
+ },
+ {
+  "name": "spglobal",
+  "employer": "S&P Global",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs"
+ },
+ {
+  "name": "morningstar",
+  "employer": "Morningstar (Sustainalytics)",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/Morningstar/jobs"
+ },
+ {
+  "name": "vanguard",
+  "employer": "Vanguard",
+  "ok": true,
+  "count": 321,
+  "error": ""
+ },
+ {
+  "name": "fidelity",
+  "employer": "Fidelity Investments",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs"
+ },
+ {
+  "name": "capitalgroup",
+  "employer": "Capital Group",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capitalgroupcareers/jobs"
+ },
+ {
+  "name": "troweprice",
+  "employer": "T. Rowe Price",
+  "ok": true,
+  "count": 138,
+  "error": ""
+ },
+ {
+  "name": "abrdn",
+  "employer": "abrdn",
+  "ok": true,
+  "count": 24,
+  "error": ""
+ },
+ {
+  "name": "blackstone",
+  "employer": "Blackstone",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs"
+ },
+ {
+  "name": "carlyle",
+  "employer": "Carlyle",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/carlyle/jobs"
+ },
+ {
+  "name": "dimensional",
+  "employer": "Dimensional Fund Advisors (Austin)",
+  "ok": true,
+  "count": 68,
+  "error": ""
+ },
+ {
+  "name": "cloudflare",
+  "employer": "Cloudflare",
+  "ok": true,
+  "count": 553,
+  "error": ""
+ },
+ {
+  "name": "sweep",
+  "employer": "Sweep",
+  "ok": true,
+  "count": 7,
+  "error": ""
+ },
+ {
+  "name": "sylvera",
+  "employer": "Sylvera",
+  "ok": true,
+  "count": 10,
+  "error": ""
+ },
+ {
+  "name": "patch",
+  "employer": "Patch",
+  "ok": true,
+  "count": 0,
+  "error": ""
+ },
+ {
+  "name": "carbondirect",
+  "employer": "Carbon Direct",
+  "ok": true,
+  "count": 2,
+  "error": ""
+ },
+ {
+  "name": "ecovadis",
+  "employer": "EcoVadis",
+  "ok": true,
+  "count": 31,
+  "error": ""
+ },
+ {
+  "name": "stripe",
+  "employer": "Stripe",
+  "ok": true,
+  "count": 730,
+  "error": ""
+ },
+ {
+  "name": "coinbase",
+  "employer": "Coinbase",
+  "ok": true,
+  "count": 245,
+  "error": ""
+ },
+ {
+  "name": "robinhood",
+  "employer": "Robinhood",
+  "ok": true,
+  "count": 181,
+  "error": ""
+ },
+ {
+  "name": "affirm",
+  "employer": "Affirm",
+  "ok": true,
+  "count": 222,
+  "error": ""
+ },
+ {
+  "name": "sofi",
+  "employer": "SoFi",
+  "ok": true,
+  "count": 60,
+  "error": ""
+ },
+ {
+  "name": "carta",
+  "employer": "Carta",
+  "ok": true,
+  "count": 64,
+  "error": ""
+ },
+ {
+  "name": "brex",
+  "employer": "Brex",
+  "ok": true,
+  "count": 288,
+  "error": ""
+ },
+ {
+  "name": "betterment",
+  "employer": "Betterment",
+  "ok": true,
+  "count": 19,
+  "error": ""
+ },
+ {
+  "name": "chime",
+  "employer": "Chime",
+  "ok": true,
+  "count": 74,
+  "error": ""
+ },
+ {
+  "name": "watershed",
+  "employer": "Watershed",
+  "ok": true,
+  "count": 44,
+  "error": ""
+ },
+ {
+  "name": "ramp",
+  "employer": "Ramp",
+  "ok": true,
+  "count": 185,
+  "error": ""
+ },
+ {
+  "name": "arcadia",
+  "employer": "Arcadia",
+  "ok": true,
+  "count": 11,
+  "error": ""
+ },
+ {
+  "name": "experian",
+  "employer": "Experian",
+  "ok": true,
+  "count": 419,
+  "error": ""
+ }
+]

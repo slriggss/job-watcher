@@ -256,6 +256,9 @@ SOURCES = [
     {"name": "abrdn", "employer": "abrdn", "ats": "workday", "tenant": "abrdn", "wd": "wd3", "site": "abrdn"},
     {"name": "blackstone", "employer": "Blackstone", "ats": "workday", "tenant": "blackstone", "wd": "wd1", "site": "Blackstone_Careers"},
     {"name": "carlyle", "employer": "Carlyle", "ats": "workday", "tenant": "carlyle", "wd": "wd1", "site": "carlyle"},
+    # Austin
+    {"name": "dimensional", "employer": "Dimensional Fund Advisors (Austin)", "ats": "workday", "tenant": "dimensional", "wd": "wd5", "site": "DFA_Careers"},
+    {"name": "cloudflare", "employer": "Cloudflare", "ats": "greenhouse", "token": "cloudflare"},
     # ESG / climate specialists
     {"name": "sweep", "employer": "Sweep", "ats": "ashby", "token": "sweep"},
     {"name": "sylvera", "employer": "Sylvera", "ats": "ashby", "token": "sylvera"},
@@ -287,9 +290,11 @@ SOURCES = [
 # (State Street, Northern Trust, Morgan Stanley, JPMorgan) are classed as banks.
 EMPLOYER_TYPE = {
     **dict.fromkeys(["invesco", "nuveen", "blueowl", "wellington", "russell", "ameriprise", "blackrock",
-                     "vanguard", "fidelity", "capitalgroup", "troweprice", "abrdn", "blackstone", "carlyle"],
+                     "vanguard", "fidelity", "capitalgroup", "troweprice", "abrdn", "blackstone", "carlyle",
+                     "dimensional"],
                     "asset manager"),
     **dict.fromkeys(["statestreet", "northerntrust", "morganstanley", "jpmorgan"], "bank"),
+    **dict.fromkeys(["cloudflare"], "tech"),
     **dict.fromkeys(["spglobal", "morningstar", "experian"], "ratings and data"),
     **dict.fromkeys(["sweep", "sylvera", "patch", "carbondirect", "ecovadis", "watershed", "arcadia"],
                     "sustainability vendor"),

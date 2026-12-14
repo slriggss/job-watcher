@@ -3,7 +3,7 @@
 [![tests](https://github.com/slriggss/job-watcher/actions/workflows/tests.yml/badge.svg)](https://github.com/slriggss/job-watcher/actions/workflows/tests.yml)
 [![daily](https://github.com/slriggss/job-watcher/actions/workflows/daily.yml/badge.svg)](https://github.com/slriggss/job-watcher/actions/workflows/daily.yml)
 
-Watch Jobber (repository name: `job-watcher`) is a tool that watches the ESG / sustainability job market. Every day GitHub Actions pulls the open postings from 39 employers' job boards, compares them with what it saw before, records what is new and what is gone, opens a GitHub Issue for the day, and publishes the result to a GitHub Pages site.
+Watch Jobber (repository name: `job-watcher`) is a tool that watches the ESG / sustainability job market. Every day GitHub Actions pulls the open postings from 41 employers' job boards, compares them with what it saw before, records what is new and what is gone, opens a GitHub Issue for the day, and publishes the result to a GitHub Pages site.
 
 - **Role watched:** ESG / sustainability / stewardship analyst work.
 - **Site:** https://slriggss.github.io/job-watcher/
@@ -66,6 +66,8 @@ Watch Jobber (repository name: `job-watcher`) is a tool that watches the ESG / s
 | wellington | Wellington Management | Workday |
 | jpmorgan | JPMorgan Chase | Oracle Recruiting Cloud |
 | russell | Russell Investments (Seattle headquarters) | Workday |
+| dimensional | Dimensional Fund Advisors (Austin headquarters) | Workday |
+| cloudflare | Cloudflare | Greenhouse |
 | ameriprise | Ameriprise (parent of Columbia Threadneedle) | Workday |
 | blackrock | BlackRock | Workday |
 | spglobal | S&P Global | Workday |
@@ -136,9 +138,9 @@ For each raw date in order, per source: a posting seen for the first time gets t
 
 **Safeguards on a pull.** A board that returns fewer than 95% of the total it reports is treated as failed, so a short pull cannot mark real postings removed. A same-day rerun writes to a scratch folder and swaps it in only if at least one source succeeded; a source that fails in the rerun keeps its earlier file from that day, and `results.json` is never deleted. `status.json` lists, per source, the last date it succeeded and a `suspect` flag when its count fell below half of its last good day.
 
-## Seattle focus
+## Seattle and Austin focus
 
-Seattle institutional asset managers are covered through Russell Investments (headquartered in Seattle) and through large boards that post Seattle roles (Morgan Stanley, which includes Parametric, and Fidelity). Use the Location filter on the Browse page (type `Seattle`) to see them.
+Seattle institutional asset managers are covered through Russell Investments (headquartered in Seattle) and through large boards that post Seattle roles (Morgan Stanley, which includes Parametric, and Fidelity). Use the Location filter on the Browse page (type `Seattle`) to see them. Austin is covered through Dimensional Fund Advisors (headquartered there), Cloudflare and the large boards that post Austin roles (type `Austin`).
 
 ## Design notes
 

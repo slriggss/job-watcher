@@ -27,7 +27,7 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - name: Fetch sources, build history, write status
         id: fetch
-        # No token here: this step talks to 39 outside hosts and does not need to write to GitHub.
+        # No token here: this step talks to 41 outside hosts and does not need to write to GitHub.
         run: uv run --locked python -m jobwatcher.pipeline --no-issue ${{ github.event_name == 'schedule' && '--once' || '' }}
       - name: Commit data
         if: steps.fetch.outputs.ran == 'true'
