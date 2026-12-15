@@ -1,0 +1,22 @@
+{
+ "fetched": 11,
+ "failed": 6,
+ "blocked": [
+  "northerntrust",
+  "nuveen",
+  "vanguard"
+ ],
+ "posting_ids": [
+  "blackstone:42100",
+  "blackstone:43125",
+  "blackstone:43891",
+  "blackstone:44613",
+  "blackstone:46609",
+  "blackstone:46625",
+  "blackstone:46727-4",
+  "carlyle:R-00375",
+  "carlyle:R-00402",
+  "troweprice:83609",
+  "troweprice:84378"
+ ]
+}
