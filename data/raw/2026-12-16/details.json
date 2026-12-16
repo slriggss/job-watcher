@@ -1,0 +1,14 @@
+{
+ "fetched": 2,
+ "failed": 7,
+ "blocked": [
+  "blackstone",
+  "carlyle",
+  "mastercard",
+  "troweprice"
+ ],
+ "posting_ids": [
+  "mastercard:R-295497",
+  "morningstar:REQ-059141"
+ ]
+}
