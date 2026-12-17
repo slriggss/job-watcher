@@ -1,0 +1,10 @@
+{
+ "fetched": 1,
+ "failed": 2,
+ "blocked": [
+  "morningstar"
+ ],
+ "posting_ids": [
+  "morningstar:REQ-058314"
+ ]
+}
