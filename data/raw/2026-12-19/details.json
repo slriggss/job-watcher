@@ -1,0 +1,16 @@
+{
+ "fetched": 4,
+ "failed": 8,
+ "blocked": [
+  "ameriprise",
+  "blueowl",
+  "capitalgroup",
+  "fidelity"
+ ],
+ "posting_ids": [
+  "ameriprise:3542-1",
+  "blueowl:R-102397",
+  "blueowl:R-102398",
+  "blueowl:R-102399"
+ ]
+}
