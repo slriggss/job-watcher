@@ -1,0 +1,17 @@
+{
+ "fetched": 6,
+ "failed": 6,
+ "blocked": [
+  "invesco",
+  "russell",
+  "wellington"
+ ],
+ "posting_ids": [
+  "russell:R-04200",
+  "russell:R-04236",
+  "russell:R-04257",
+  "russell:R-04262",
+  "russell:R-04264",
+  "russell:R-04279"
+ ]
+}
