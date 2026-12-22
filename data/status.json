@@ -1,10 +1,10 @@
 {
- "run_time": "2026-12-21T07:11:00Z",
+ "run_time": "2026-12-22T07:29:43Z",
  "first_run_date": "2026-10-29",
- "days_with_success": 34,
- "open": 10191,
- "new_today": 8,
- "removed_today": 20,
+ "days_with_success": 35,
+ "open": 10161,
+ "new_today": 56,
+ "removed_today": 91,
  "sources": [
   {
    "name": "statestreet",
@@ -63,10 +63,10 @@
   {
    "name": "blueowl",
    "employer": "Blue Owl",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/BlueOwl/jobs",
-   "last_ok": "2026-12-17",
+   "ok": true,
+   "count": 54,
+   "error": "",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -82,17 +82,17 @@
    "name": "jpmorgan",
    "employer": "JPMorgan Chase",
    "ok": true,
-   "count": 275,
+   "count": 277,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "russell",
    "employer": "Russell Investments (Seattle)",
-   "ok": true,
-   "count": 33,
-   "error": "",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://russell.wd5.myworkdayjobs.com/wday/cxs/russell/RussellInvestments/jobs",
    "last_ok": "2026-12-21",
    "suspect": false
   },
@@ -162,10 +162,10 @@
   {
    "name": "troweprice",
    "employer": "T. Rowe Price",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/TRowePrice/jobs",
-   "last_ok": "2026-12-18",
+   "ok": true,
+   "count": 125,
+   "error": "",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -189,10 +189,10 @@
   {
    "name": "carlyle",
    "employer": "Carlyle",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/carlyle/jobs",
-   "last_ok": "2026-12-17",
+   "ok": true,
+   "count": 54,
+   "error": "",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -208,9 +208,9 @@
    "name": "cloudflare",
    "employer": "Cloudflare",
    "ok": true,
-   "count": 561,
+   "count": 558,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -228,7 +228,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -237,7 +237,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -246,79 +246,79 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "ecovadis",
    "employer": "EcoVadis",
    "ok": true,
-   "count": 34,
+   "count": 33,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "stripe",
    "employer": "Stripe",
    "ok": true,
-   "count": 738,
+   "count": 730,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "coinbase",
    "employer": "Coinbase",
    "ok": true,
-   "count": 221,
+   "count": 219,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "robinhood",
    "employer": "Robinhood",
    "ok": true,
-   "count": 214,
+   "count": 216,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "affirm",
    "employer": "Affirm",
    "ok": true,
-   "count": 218,
+   "count": 212,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "sofi",
    "employer": "SoFi",
    "ok": true,
-   "count": 67,
+   "count": 71,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "carta",
    "employer": "Carta",
    "ok": true,
-   "count": 62,
+   "count": 63,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "brex",
    "employer": "Brex",
    "ok": true,
-   "count": 278,
+   "count": 283,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -327,34 +327,34 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "chime",
    "employer": "Chime",
    "ok": true,
-   "count": 76,
+   "count": 77,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "watershed",
    "employer": "Watershed",
    "ok": true,
-   "count": 40,
+   "count": 42,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "ramp",
    "employer": "Ramp",
    "ok": true,
-   "count": 183,
+   "count": 181,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
@@ -363,16 +363,16 @@
    "ok": true,
    "count": 12,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   },
   {
    "name": "experian",
    "employer": "Experian",
    "ok": true,
-   "count": 397,
+   "count": 385,
    "error": "",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "suspect": false
   }
  ]

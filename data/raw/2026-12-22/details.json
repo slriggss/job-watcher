@@ -1,0 +1,17 @@
+{
+ "fetched": 6,
+ "failed": 6,
+ "blocked": [
+  "northerntrust",
+  "nuveen",
+  "vanguard"
+ ],
+ "posting_ids": [
+  "nuveen:R260800470",
+  "nuveen:R261100306",
+  "nuveen:R261100313",
+  "vanguard:177049",
+  "vanguard:178735-1",
+  "vanguard:182498"
+ ]
+}
