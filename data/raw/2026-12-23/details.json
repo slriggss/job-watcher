@@ -1,0 +1,23 @@
+{
+ "fetched": 12,
+ "failed": 6,
+ "blocked": [
+  "blackstone",
+  "mastercard",
+  "troweprice"
+ ],
+ "posting_ids": [
+  "blackstone:46533-1",
+  "carlyle:R-00396",
+  "carlyle:R-00397",
+  "mastercard:R-296506",
+  "troweprice:84466",
+  "troweprice:84468",
+  "troweprice:84472",
+  "troweprice:84670-1",
+  "troweprice:84950-1",
+  "troweprice:84958",
+  "troweprice:85043",
+  "troweprice:85044"
+ ]
+}
