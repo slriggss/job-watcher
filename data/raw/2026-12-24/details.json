@@ -1,0 +1,24 @@
+{
+ "fetched": 15,
+ "failed": 2,
+ "blocked": [
+  "carlyle"
+ ],
+ "posting_ids": [
+  "carlyle:R-00041-1",
+  "carlyle:R-00047-1",
+  "carlyle:R-00049-1",
+  "carlyle:R-00077-1",
+  "carlyle:R-00084-1",
+  "carlyle:R-00092",
+  "carlyle:R-00094-1",
+  "carlyle:R-00114-1",
+  "carlyle:R-00117-1",
+  "carlyle:R-00136-1",
+  "carlyle:R-00151-1",
+  "carlyle:R-00165-1",
+  "carlyle:R-00173",
+  "carlyle:R-00180-1",
+  "morningstar:REQ-058833"
+ ]
+}
