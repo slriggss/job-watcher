@@ -87,6 +87,7 @@ def build_history(days, sources=None, enrich=None):
     by_name = BY_NAME if sources is None else {s["name"]: s for s in sources}
     history = {}
     first_day = {}  # source name -> date of that source's first raw file
+    searching = set()  # sources that have switched from a whole-board pull to a keyword search
     for date in sorted(days):
         for name, raw in days[date].items():
             src = by_name.get(name)
@@ -106,6 +107,12 @@ def build_history(days, sources=None, enrich=None):
                     cur["last_seen"] = date
                     cur["status"] = "open"
                     cur["removed_date"] = ""
+            if isinstance(raw, dict) and raw.get("searched") and name not in searching:
+                # On the switch day, postings outside the search were not taken down: drop them, don't call them removed
+                searching.add(name)
+                for pid in [p for p, c in history.items()
+                            if c["source"] == name and c["status"] == "open" and p not in listed]:
+                    del history[pid]
             for pid, cur in history.items():
                 if cur["source"] == name and cur["status"] == "open" and pid not in listed:
                     cur["status"] = "removed"

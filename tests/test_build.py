@@ -108,3 +108,13 @@ def test_status_counts():
     assert st["removed_today"] == 1   # posting 1
     assert st["sources"] == [{"name": "a", "ok": True, "count": 2, "error": ""},
                              {"name": "b", "ok": False, "count": 0, "error": "boom"}]
+
+
+def test_switching_to_search_does_not_report_removals():
+    wd = {"name": "w", "employer": "W", "ats": "workday", "tenant": "w", "wd": "wd1", "site": "s"}
+    a, b = ({"externalPath": f"/job/x_R-{n}", "title": f"Role {n}"} for n in (1, 2))
+    days = {"2026-01-01": {"w": {"total": 2, "jobPostings": [a, b]}},
+            "2026-01-02": {"w": {"total": 1, "jobPostings": [a], "searched": ["ESG"]}},
+            "2026-01-03": {"w": {"total": 0, "jobPostings": [], "searched": ["ESG"]}}}
+    rows = build_history(days, [wd])
+    assert [(r["posting_id"], r["status"]) for r in rows] == [("w:R-1", "removed")]

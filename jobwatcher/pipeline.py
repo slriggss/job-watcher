@@ -87,8 +87,8 @@ def fetch_all(date, sources=None):
     _gave_up.clear()
     workday = [x for x in todo if x["ats"] == "workday"]
     others = [x for x in todo if x["ats"] != "workday"]
-    with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=2) as slow:
-        # Workday boards go through a narrow pool of 2 so 19 of them are not hit at once
+    with ThreadPoolExecutor(max_workers=6) as pool, ThreadPoolExecutor(max_workers=1) as slow:
+        # Workday boards go one at a time: they share a rate limit
         got_workday = slow.map(fetch_source, workday)
         got_others = pool.map(fetch_source, others)
         by_name = {f[0]: f for f in (*got_workday, *got_others)}

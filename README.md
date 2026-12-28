@@ -3,7 +3,7 @@
 [![tests](https://github.com/slriggss/job-watcher/actions/workflows/tests.yml/badge.svg)](https://github.com/slriggss/job-watcher/actions/workflows/tests.yml)
 [![daily](https://github.com/slriggss/job-watcher/actions/workflows/daily.yml/badge.svg)](https://github.com/slriggss/job-watcher/actions/workflows/daily.yml)
 
-Watch Jobber (repository name: `job-watcher`) is a tool that watches the ESG / sustainability job market. Every day GitHub Actions pulls the open postings from 41 employers' job boards, compares them with what it saw before, records what is new and what is gone, opens a GitHub Issue for the day, and publishes the result to a GitHub Pages site.
+Watch Jobber (repository name: `job-watcher`) is a tool that watches the ESG / sustainability job market. Every day GitHub Actions pulls the open postings from 49 employers' job boards, compares them with what it saw before, records what is new and what is gone, opens a GitHub Issue for the day, and publishes the result to a GitHub Pages site.
 
 - **Role watched:** ESG / sustainability / stewardship analyst work.
 - **Site:** https://slriggss.github.io/job-watcher/
