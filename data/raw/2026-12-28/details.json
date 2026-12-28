@@ -1,0 +1,26 @@
+{
+ "fetched": 12,
+ "failed": 11,
+ "blocked": [
+  "abrdn",
+  "blackrock",
+  "dimensional",
+  "morganstanley",
+  "russell",
+  "statestreet"
+ ],
+ "posting_ids": [
+  "abrdn:R0074361",
+  "abrdn:R0074364",
+  "blackrock:R267000",
+  "blackrock:R267046",
+  "blackrock:R267175-1",
+  "dimensional:2026-9141",
+  "dimensional:2026-9142",
+  "dimensional:2026-9143",
+  "dimensional:2026-9144",
+  "russell:R-04339",
+  "russell:R-04344",
+  "spglobal:325081-1"
+ ]
+}
