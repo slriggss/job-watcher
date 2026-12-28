@@ -21,16 +21,16 @@ function readUrl() {
 function writeUrl() {
   const p = new URLSearchParams();
   if (scope !== "role") p.set("scope", scope);
-  for (const id of FILTER_IDS) { const v = $("#" + id).value; if (v && !(id === "sort" && v === "desc")) p.set(URL_NAMES[id], v); }
+  for (const id of FILTER_IDS) { const v = $("#" + id).value; if (v && !(id === "sort" && v === "pref")) p.set(URL_NAMES[id], v); }
   const qs = p.toString();
   try { history.replaceState(null, "", qs ? "?" + qs : location.pathname); } catch (e) { /* ignore */ }
 }
 
 function clearFilters() {
-  for (const id of FILTER_IDS) $("#" + id).value = id === "sort" ? "desc" : "";
+  for (const id of FILTER_IDS) $("#" + id).value = id === "sort" ? "pref" : "";
   fillEmployers(); limit = PAGE; view();
 }
-const filtersActive = () => FILTER_IDS.some(id => $("#" + id).value && !(id === "sort" && $("#" + id).value === "desc"));
+const filtersActive = () => FILTER_IDS.some(id => $("#" + id).value && !(id === "sort" && $("#" + id).value === "pref"));
 
 // ---- the controls ----
 function fillEmployers() {
@@ -98,8 +98,8 @@ function view() {
     out = allRows.filter(r => shortlist.has(r.posting_id));  // removed postings stay, marked as removed
   } else {
     out = openRows.filter(matches);
-    const dir = $("#sort").value === "asc" ? 1 : -1;
-    out.sort((a, b) => dir * a.first_seen.localeCompare(b.first_seen) || a.posting_id.localeCompare(b.posting_id));
+    const sort = $("#sort").value, dir = sort === "asc" ? 1 : -1;
+    out.sort((a, b) => (sort === "pref" ? placeRank(a) - placeRank(b) : 0) || dir * a.first_seen.localeCompare(b.first_seen) || a.posting_id.localeCompare(b.posting_id));
   }
   $("#count").textContent = isShort ? `${plural(out.length, "saved posting", "saved postings")}` : plural(out.length, "posting", "postings");
   $("#list").innerHTML = out.slice(0, limit).map(rowHtml).join("") || emptyMessage(isShort);

@@ -42,6 +42,20 @@ function placeHtml(r) {
   const label = i > 0 ? place.slice(0, i) + " · " + place.slice(i + 2) : place;
   return ` · <span class="chip intl" title="Outside the United States: ${esc(place)}">${esc(label)}</span>`;
 }
+// Where I want to work, best first: 0 Seattle or the EU, 1 Japan, Korea or Bangkok, 2 elsewhere in the US,
+// 3 the UK, 4 anywhere else or not stated. A posting with several locations takes its best one.
+const SEATTLE = /seattle/i;
+const US_PLACE = /, (A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]|US)$/;
+// US places written without a state
+const US_BARE = /\b(united states|new york|new jersey|boston|chicago|san francisco|los angeles|miami|austin|dallas|houston|irvine|denver|atlanta)\b/i;
+const EU = /\b(austria|belgium|bulgaria|croatia|cyprus|czech\w*|denmark|estonia|finland|france|germany|greece|hungary|ireland|italy|latvia|lithuania|luxembourg|malta|netherlands|poland|portugal|romania|slovakia|slovenia|spain|sweden|amsterdam|barcelona|berlin|brussels|bucharest|budapest|copenhagen|dublin|frankfurt|lisbon|madrid|milano?|munich|paris|stockholm|vienna|warsaw|wien)\b/i;
+const ASIA = /\b(japan|tokyo|korea|seoul|bangkok|thailand)\b/i;
+const BRITAIN = /\b(uk|gbr|united kingdom|england|scotland|london|edinburgh)\b/i;
+function placeRank(r) {
+  const places = String(r.locations_all || r.location_norm || r.location || "").split(";");
+  return Math.min(...places.map(p => SEATTLE.test(p) ? 0 : US_PLACE.test(p.trim()) ? 2 : EU.test(p) ? 0 :
+    ASIA.test(p) ? 1 : BRITAIN.test(p) ? 3 : US_BARE.test(p) || r.country === "US" ? 2 : 4));
+}
 // "bank" -> "Bank", "ratings and data" -> "Ratings and data"
 const typeLabel = t => (t ? t[0].toUpperCase() + t.slice(1) : "");
 

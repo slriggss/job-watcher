@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#5e1f2b">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <main id="main">
@@ -22,14 +22,14 @@
     <label>Employer<select id="employer"><option value="">All employers</option></select></label>
     <label>Location contains<input id="loc" type="search" placeholder="e.g. New York"></label>
     <label>Days open<select id="days"><option value="">Any</option></select></label>
-    <label>Sort by first seen<select id="sort"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></label>
+    <label>Sort<select id="sort"><option value="pref">My locations first</option><option value="desc">Newest first</option><option value="asc">Oldest first</option></select></label>
   </div>
   <p class="muted"><span id="count" aria-live="polite"></span> <button type="button" id="clear" class="linklike" hidden>Clear filters</button></p>
   <p id="toast" class="toast" role="status" hidden></p>
   <ul class="posts" id="list"><li class="skel row-skel"></li><li class="skel row-skel"></li><li class="skel row-skel"></li><li class="skel row-skel"></li></ul>
   <p><button type="button" id="more" hidden>Show more</button></p>
 </main>
-<script src="app.js?v=11"></script>
-<script src="browse.js?v=11"></script>
+<script src="app.js?v=12"></script>
+<script src="browse.js?v=12"></script>
 </body>
 </html>

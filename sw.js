@@ -3,9 +3,9 @@
 // - Only page navigations fall back to index.html. A data file that is not cached fails as missing, so the
 //   page can say so instead of trying to parse HTML as JSON.
 // - A data request waits at most DATA_TIMEOUT_MS for the network, then uses the cached copy if there is one.
-const CACHE = "job-watcher-v11";  // bump together with the ?v= on the script and style tags in the three pages
-const SHELL = ["./", "index.html", "browse.html", "market.html", "style.css?v=11", "app.js?v=11", "charts.js?v=11",
-  "market.js?v=11", "cards.js?v=11", "browse.js?v=11", "facts.js?v=11", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png",
+const CACHE = "job-watcher-v12";  // bump together with the ?v= on the script and style tags in the three pages
+const SHELL = ["./", "index.html", "browse.html", "market.html", "style.css?v=12", "app.js?v=12", "charts.js?v=12",
+  "market.js?v=12", "cards.js?v=12", "browse.js?v=12", "facts.js?v=12", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png",
   "icon-maskable-512.png", "fonts/EBGaramond.woff2", "fonts/Inter.woff2"];
 const DATA = ["data/status.json", "data/history.csv"];
 const DATA_TIMEOUT_MS = 4000;

@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#5e1f2b">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <main class="wide">
@@ -35,10 +35,10 @@
     </section>
   </div>
 </main>
-<script src="app.js?v=11"></script>
-<script src="market.js?v=11"></script>
-<script src="cards.js?v=11"></script>
-<script src="facts.js?v=11"></script>
+<script src="app.js?v=12"></script>
+<script src="market.js?v=12"></script>
+<script src="cards.js?v=12"></script>
+<script src="facts.js?v=12"></script>
 <script>
 renderNav("index.html");
 // A small fact from women's business history, different each day
@@ -55,7 +55,7 @@ const plural = (n, one, many) => `${n.toLocaleString()} ${n === 1 ? one : many}`
 // Role and asset-manager ESG postings show at once as compact rows. Everything else is one click away and is
 // drawn only then, so the page stays short and fast.
 function list(el, head, label, items) {
-  items.sort((a, b) => mine(b) - mine(a) || a.employer.localeCompare(b.employer) || a.title.localeCompare(b.title));
+  items.sort((a, b) => mine(b) - mine(a) || placeRank(a) - placeRank(b) || a.employer.localeCompare(b.employer) || a.title.localeCompare(b.title));
   const picked = items.filter(mine), rest = items.filter(r => !mine(r));
   $(head).textContent = `${label} (${items.length})`;
   const ul = $(el);
