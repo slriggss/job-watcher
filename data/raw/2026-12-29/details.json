@@ -1,0 +1,11 @@
+{
+ "fetched": 0,
+ "failed": 7,
+ "blocked": [
+  "northerntrust",
+  "nuveen",
+  "spglobal",
+  "vanguard"
+ ],
+ "posting_ids": []
+}
