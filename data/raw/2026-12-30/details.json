@@ -1,0 +1,32 @@
+{
+ "fetched": 22,
+ "failed": 2,
+ "blocked": [
+  "blackstone",
+  "troweprice"
+ ],
+ "posting_ids": [
+  "blackstone:46059-1",
+  "blackstone:46586",
+  "blackstone:46614",
+  "blackstone:46718",
+  "blackstone:46800",
+  "blackstone:46812",
+  "blackstone:46823",
+  "blackstone:46825",
+  "blackstone:46873",
+  "blackstone:46895",
+  "blackstone:46907-1",
+  "blackstone:47010",
+  "blackstone:47011-1",
+  "blackstone:47015",
+  "blackstone:47039",
+  "troweprice:84573",
+  "troweprice:84632-1",
+  "troweprice:84759",
+  "troweprice:84783",
+  "troweprice:84790",
+  "troweprice:84934",
+  "troweprice:84962"
+ ]
+}

@@ -1,46 +1,46 @@
 {
- "run_time": "2026-12-29T08:14:48Z",
+ "run_time": "2026-12-30T07:51:00Z",
  "first_run_date": "2026-10-29",
- "days_with_success": 42,
- "open": 7168,
- "new_today": 47,
- "removed_today": 36,
+ "days_with_success": 43,
+ "open": 5108,
+ "new_today": 45,
+ "removed_today": 72,
  "sources": [
   {
    "name": "statestreet",
    "employer": "State Street",
    "ok": true,
-   "count": 34,
+   "count": 33,
    "error": "",
-   "last_ok": "2026-12-29",
-   "suspect": true
+   "last_ok": "2026-12-30",
+   "suspect": false
   },
   {
    "name": "invesco",
    "employer": "Invesco",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs",
-   "last_ok": "2026-12-27",
-   "suspect": false
+   "ok": true,
+   "count": 83,
+   "error": "",
+   "last_ok": "2026-12-30",
+   "suspect": true
   },
   {
    "name": "mastercard",
    "employer": "Mastercard",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
-   "last_ok": "2026-12-17",
-   "suspect": false
+   "ok": true,
+   "count": 10,
+   "error": "",
+   "last_ok": "2026-12-30",
+   "suspect": true
   },
   {
    "name": "morganstanley",
    "employer": "Morgan Stanley",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "error": "",
-   "last_ok": "2026-12-29",
-   "suspect": true
+   "last_ok": "2026-12-30",
+   "suspect": false
   },
   {
    "name": "northerntrust",
@@ -48,71 +48,71 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-29",
-   "suspect": true
+   "last_ok": "2026-12-30",
+   "suspect": false
   },
   {
    "name": "nuveen",
    "employer": "Nuveen (TIAA)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tiaa.wd1.myworkdayjobs.com/wday/cxs/tiaa/Search/jobs",
-   "last_ok": "2026-12-25",
+   "ok": true,
+   "count": 153,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "blueowl",
    "employer": "Blue Owl",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/BlueOwl/jobs",
-   "last_ok": "2026-12-25",
+   "ok": true,
+   "count": 51,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "wellington",
    "employer": "Wellington Management",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs",
-   "last_ok": "2026-12-25",
+   "ok": true,
+   "count": 123,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "jpmorgan",
    "employer": "JPMorgan Chase",
    "ok": true,
-   "count": 272,
+   "count": 270,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "russell",
    "employer": "Russell Investments (Seattle)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://russell.wd5.myworkdayjobs.com/wday/cxs/russell/RussellInvestments/jobs",
-   "last_ok": "2026-12-28",
+   "ok": true,
+   "count": 29,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "ameriprise",
    "employer": "Ameriprise (Columbia Threadneedle)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/ameriprise/jobs",
-   "last_ok": "2026-12-25",
+   "ok": true,
+   "count": 199,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "blackrock",
    "employer": "BlackRock",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
-   "last_ok": "2026-12-04",
-   "suspect": false
+   "ok": true,
+   "count": 12,
+   "error": "",
+   "last_ok": "2026-12-30",
+   "suspect": true
   },
   {
    "name": "spglobal",
@@ -126,46 +126,46 @@
   {
    "name": "morningstar",
    "employer": "Morningstar (Sustainalytics)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/Morningstar/jobs",
-   "last_ok": "2026-12-25",
+   "ok": true,
+   "count": 136,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "vanguard",
    "employer": "Vanguard",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
-   "last_ok": "2026-12-14",
-   "suspect": false
+   "ok": true,
+   "count": 8,
+   "error": "",
+   "last_ok": "2026-12-30",
+   "suspect": true
   },
   {
    "name": "fidelity",
    "employer": "Fidelity Investments",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs",
-   "last_ok": "2026-11-15",
-   "suspect": false
+   "ok": true,
+   "count": 18,
+   "error": "",
+   "last_ok": "2026-12-30",
+   "suspect": true
   },
   {
    "name": "capitalgroup",
    "employer": "Capital Group",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capitalgroupcareers/jobs",
-   "last_ok": "2026-12-28",
+   "ok": true,
+   "count": 147,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "troweprice",
    "employer": "T. Rowe Price",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/TRowePrice/jobs",
-   "last_ok": "2026-12-24",
+   "ok": true,
+   "count": 122,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -180,37 +180,37 @@
   {
    "name": "blackstone",
    "employer": "Blackstone",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs",
-   "last_ok": "2026-12-24",
+   "ok": true,
+   "count": 136,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "carlyle",
    "employer": "Carlyle",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/carlyle/jobs",
-   "last_ok": "2026-12-28",
+   "ok": true,
+   "count": 55,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "dimensional",
    "employer": "Dimensional Fund Advisors (Austin)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dimensional.wd5.myworkdayjobs.com/wday/cxs/dimensional/DFA_Careers/jobs",
-   "last_ok": "2026-12-25",
+   "ok": true,
+   "count": 64,
+   "error": "",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "cloudflare",
    "employer": "Cloudflare",
    "ok": true,
-   "count": 536,
+   "count": 534,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -228,7 +228,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -237,7 +237,7 @@
    "ok": true,
    "count": 13,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -246,16 +246,16 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "artisanpartners",
    "employer": "Artisan Partners",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -264,7 +264,7 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -273,7 +273,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -282,7 +282,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -300,7 +300,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -309,7 +309,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -318,7 +318,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -327,7 +327,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -336,7 +336,7 @@
    "ok": true,
    "count": 720,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -345,34 +345,34 @@
    "ok": true,
    "count": 211,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "robinhood",
    "employer": "Robinhood",
    "ok": true,
-   "count": 214,
+   "count": 219,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "affirm",
    "employer": "Affirm",
    "ok": true,
-   "count": 197,
+   "count": 199,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "sofi",
    "employer": "SoFi",
    "ok": true,
-   "count": 75,
+   "count": 77,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -381,7 +381,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -390,7 +390,7 @@
    "ok": true,
    "count": 283,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 14,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -408,25 +408,25 @@
    "ok": true,
    "count": 75,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "watershed",
    "employer": "Watershed",
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "ramp",
    "employer": "Ramp",
    "ok": true,
-   "count": 178,
+   "count": 176,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
@@ -435,16 +435,16 @@
    "ok": true,
    "count": 11,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   },
   {
    "name": "experian",
    "employer": "Experian",
    "ok": true,
-   "count": 371,
+   "count": 365,
    "error": "",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "suspect": false
   }
  ]
