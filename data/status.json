@@ -1,17 +1,17 @@
 {
- "run_time": "2027-01-01T08:07:57Z",
+ "run_time": "2027-01-02T07:40:41Z",
  "first_run_date": "2026-10-29",
- "days_with_success": 45,
- "open": 5060,
- "new_today": 8,
- "removed_today": 33,
+ "days_with_success": 46,
+ "open": 5061,
+ "new_today": 1,
+ "removed_today": 2,
  "sources": [
   {
    "name": "statestreet",
    "employer": "State Street",
-   "ok": true,
-   "count": 27,
-   "error": "",
+   "ok": false,
+   "count": 0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2027-01-01",
    "suspect": false
   },
@@ -20,7 +20,7 @@
    "employer": "Invesco",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -29,7 +29,7 @@
    "employer": "Mastercard",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -38,7 +38,7 @@
    "employer": "Morgan Stanley",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -47,7 +47,7 @@
    "employer": "Northern Trust",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -56,7 +56,7 @@
    "employer": "Nuveen (TIAA)",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tiaa.wd1.myworkdayjobs.com/wday/cxs/tiaa/Search/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -65,7 +65,7 @@
    "employer": "Blue Owl",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/BlueOwl/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -74,7 +74,7 @@
    "employer": "Wellington Management",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -82,9 +82,9 @@
    "name": "jpmorgan",
    "employer": "JPMorgan Chase",
    "ok": true,
-   "count": 264,
+   "count": 265,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -92,7 +92,7 @@
    "employer": "Russell Investments (Seattle)",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://russell.wd5.myworkdayjobs.com/wday/cxs/russell/RussellInvestments/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -101,7 +101,7 @@
    "employer": "Ameriprise (Columbia Threadneedle)",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/ameriprise/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -110,7 +110,7 @@
    "employer": "BlackRock",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -119,7 +119,7 @@
    "employer": "S&P Global",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-04",
    "suspect": false
   },
@@ -128,7 +128,7 @@
    "employer": "Morningstar (Sustainalytics)",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/Morningstar/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -137,7 +137,7 @@
    "employer": "Vanguard",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -146,7 +146,7 @@
    "employer": "Fidelity Investments",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -155,7 +155,7 @@
    "employer": "Capital Group",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capitalgroupcareers/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -164,7 +164,7 @@
    "employer": "T. Rowe Price",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/TRowePrice/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -173,7 +173,7 @@
    "employer": "abrdn",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abrdn.wd3.myworkdayjobs.com/wday/cxs/abrdn/abrdn/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-25",
    "suspect": false
   },
@@ -182,7 +182,7 @@
    "employer": "Blackstone",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs",
+   "error": "HTTPError: 520 Server Error: <none> for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -191,7 +191,7 @@
    "employer": "Carlyle",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/carlyle/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -200,7 +200,7 @@
    "employer": "Dimensional Fund Advisors (Austin)",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dimensional.wd5.myworkdayjobs.com/wday/cxs/dimensional/DFA_Careers/jobs",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-30",
    "suspect": false
   },
@@ -210,7 +210,7 @@
    "ok": true,
    "count": 531,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -228,7 +228,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -237,7 +237,7 @@
    "ok": true,
    "count": 13,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -246,7 +246,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -255,7 +255,7 @@
    "ok": true,
    "count": 13,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -264,7 +264,7 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -273,7 +273,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -282,7 +282,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -291,7 +291,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -300,7 +300,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -309,7 +309,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -318,7 +318,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -327,34 +327,34 @@
    "ok": true,
    "count": 27,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
    "name": "stripe",
    "employer": "Stripe",
    "ok": true,
-   "count": 717,
+   "count": 716,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
    "name": "coinbase",
    "employer": "Coinbase",
    "ok": true,
-   "count": 211,
+   "count": 210,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
    "name": "robinhood",
    "employer": "Robinhood",
    "ok": true,
-   "count": 199,
+   "count": 201,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -363,7 +363,7 @@
    "ok": true,
    "count": 194,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -372,7 +372,7 @@
    "ok": true,
    "count": 78,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -381,7 +381,7 @@
    "ok": true,
    "count": 60,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -390,7 +390,7 @@
    "ok": true,
    "count": 283,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -399,7 +399,7 @@
    "ok": true,
    "count": 14,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -408,7 +408,7 @@
    "ok": true,
    "count": 75,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -417,7 +417,7 @@
    "ok": true,
    "count": 39,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -426,7 +426,7 @@
    "ok": true,
    "count": 175,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -435,7 +435,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   },
   {
@@ -444,7 +444,7 @@
    "ok": true,
    "count": 364,
    "error": "",
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "suspect": false
   }
  ]

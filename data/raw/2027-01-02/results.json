@@ -1,0 +1,345 @@
+[
+ {
+  "name": "statestreet",
+  "employer": "State Street",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "invesco",
+  "employer": "Invesco",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "mastercard",
+  "employer": "Mastercard",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "morganstanley",
+  "employer": "Morgan Stanley",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "northerntrust",
+  "employer": "Northern Trust",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "nuveen",
+  "employer": "Nuveen (TIAA)",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "blueowl",
+  "employer": "Blue Owl",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "wellington",
+  "employer": "Wellington Management",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "jpmorgan",
+  "employer": "JPMorgan Chase",
+  "ok": true,
+  "count": 265,
+  "error": ""
+ },
+ {
+  "name": "russell",
+  "employer": "Russell Investments (Seattle)",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "ameriprise",
+  "employer": "Ameriprise (Columbia Threadneedle)",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "blackrock",
+  "employer": "BlackRock",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "spglobal",
+  "employer": "S&P Global",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "morningstar",
+  "employer": "Morningstar (Sustainalytics)",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "vanguard",
+  "employer": "Vanguard",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "fidelity",
+  "employer": "Fidelity Investments",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "capitalgroup",
+  "employer": "Capital Group",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "troweprice",
+  "employer": "T. Rowe Price",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "abrdn",
+  "employer": "abrdn",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "blackstone",
+  "employer": "Blackstone",
+  "ok": false,
+  "count": 0,
+  "error": "HTTPError: 520 Server Error: <none> for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs"
+ },
+ {
+  "name": "carlyle",
+  "employer": "Carlyle",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "dimensional",
+  "employer": "Dimensional Fund Advisors (Austin)",
+  "ok": false,
+  "count": 0,
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "cloudflare",
+  "employer": "Cloudflare",
+  "ok": true,
+  "count": 531,
+  "error": ""
+ },
+ {
+  "name": "parnassusinvestments",
+  "employer": "Parnassus Investments",
+  "ok": true,
+  "count": 1,
+  "error": ""
+ },
+ {
+  "name": "ethic",
+  "employer": "Ethic",
+  "ok": true,
+  "count": 2,
+  "error": ""
+ },
+ {
+  "name": "glenmede",
+  "employer": "Glenmede",
+  "ok": true,
+  "count": 13,
+  "error": ""
+ },
+ {
+  "name": "arielinvestments",
+  "employer": "Ariel Investments",
+  "ok": true,
+  "count": 2,
+  "error": ""
+ },
+ {
+  "name": "artisanpartners",
+  "employer": "Artisan Partners",
+  "ok": true,
+  "count": 13,
+  "error": ""
+ },
+ {
+  "name": "gmo",
+  "employer": "GMO",
+  "ok": true,
+  "count": 5,
+  "error": ""
+ },
+ {
+  "name": "triplejump",
+  "employer": "Triple Jump (Amsterdam)",
+  "ok": true,
+  "count": 1,
+  "error": ""
+ },
+ {
+  "name": "oikocredit",
+  "employer": "Oikocredit (Netherlands)",
+  "ok": true,
+  "count": 7,
+  "error": ""
+ },
+ {
+  "name": "sweep",
+  "employer": "Sweep",
+  "ok": true,
+  "count": 0,
+  "error": ""
+ },
+ {
+  "name": "sylvera",
+  "employer": "Sylvera",
+  "ok": true,
+  "count": 10,
+  "error": ""
+ },
+ {
+  "name": "patch",
+  "employer": "Patch",
+  "ok": true,
+  "count": 0,
+  "error": ""
+ },
+ {
+  "name": "carbondirect",
+  "employer": "Carbon Direct",
+  "ok": true,
+  "count": 2,
+  "error": ""
+ },
+ {
+  "name": "ecovadis",
+  "employer": "EcoVadis",
+  "ok": true,
+  "count": 27,
+  "error": ""
+ },
+ {
+  "name": "stripe",
+  "employer": "Stripe",
+  "ok": true,
+  "count": 716,
+  "error": ""
+ },
+ {
+  "name": "coinbase",
+  "employer": "Coinbase",
+  "ok": true,
+  "count": 210,
+  "error": ""
+ },
+ {
+  "name": "robinhood",
+  "employer": "Robinhood",
+  "ok": true,
+  "count": 201,
+  "error": ""
+ },
+ {
+  "name": "affirm",
+  "employer": "Affirm",
+  "ok": true,
+  "count": 194,
+  "error": ""
+ },
+ {
+  "name": "sofi",
+  "employer": "SoFi",
+  "ok": true,
+  "count": 78,
+  "error": ""
+ },
+ {
+  "name": "carta",
+  "employer": "Carta",
+  "ok": true,
+  "count": 60,
+  "error": ""
+ },
+ {
+  "name": "brex",
+  "employer": "Brex",
+  "ok": true,
+  "count": 283,
+  "error": ""
+ },
+ {
+  "name": "betterment",
+  "employer": "Betterment",
+  "ok": true,
+  "count": 14,
+  "error": ""
+ },
+ {
+  "name": "chime",
+  "employer": "Chime",
+  "ok": true,
+  "count": 75,
+  "error": ""
+ },
+ {
+  "name": "watershed",
+  "employer": "Watershed",
+  "ok": true,
+  "count": 39,
+  "error": ""
+ },
+ {
+  "name": "ramp",
+  "employer": "Ramp",
+  "ok": true,
+  "count": 175,
+  "error": ""
+ },
+ {
+  "name": "arcadia",
+  "employer": "Arcadia",
+  "ok": true,
+  "count": 10,
+  "error": ""
+ },
+ {
+  "name": "experian",
+  "employer": "Experian",
+  "ok": true,
+  "count": 364,
+  "error": ""
+ }
+]

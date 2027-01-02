@@ -1,0 +1,11 @@
+{
+ "fetched": 0,
+ "failed": 12,
+ "blocked": [
+  "ameriprise",
+  "blueowl",
+  "capitalgroup",
+  "fidelity"
+ ],
+ "posting_ids": []
+}
